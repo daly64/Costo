@@ -1,0 +1,2 @@
+Sans clé : 401
+Avec clé : {"updatedAt":1795020057698,"data":{"schema":2,"products":[{"id":"p14","kind":"BOISSON","name":"Express","hidden":false,"margin":75,"menuId":"14","recipe":[{"qty":8,"ingredientId":"cafe"},{"qty":10,"ingredientId":"sucre"}],"category":"Cafés","salePrice":2},{"id":"p15","kind":"BOISSON","name":"Demi",

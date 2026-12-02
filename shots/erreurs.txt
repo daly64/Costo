@@ -1,0 +1,2 @@
+--------- beginning of main
+12-02 12:35:34.332  1555  1757 E PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdates():268 Get empty configurations.
